@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeaWay - Ferry & Island Cruise Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <center>
+            <h1>🌊 SEAWAY</h1>
+            <h3>Coastal Ferry & Island Cruise Booking Portal</h3>
+            <p>Explore Islands. Cross Rivers. Travel Without Limits.</p>
+        </center>
+
+        <hr>
+
+        <nav>
+            <center>
+                <a href="#home">Home</a> |
+                <a href="#booking">Book Tickets</a> |
+                <a href="#timetable">Timetable</a> |
+                <a href="#destinations">Destinations</a> |
+                <a href="#fares">Fare Guide</a> |
+                <a href="#safety">Safety</a> |
+                <a href="#contact">Contact</a>
+            </center>
+        </nav>
+
+        <hr>
+    </header>
+
+    <section id="home">
+
+        <center>
+            <h1>YOUR JOURNEY BEGINS WITH THE SEA</h1>
+
+            <h2>Discover Beautiful Islands & Coastal Destinations</h2>
+
+            <p>
+                Experience a smarter and easier way to travel across
+                coastal rivers, islands and beautiful destinations.
+                Find ferry schedules, compare services and plan your journey.
+            </p>
+
+            <p>
+                <a href="#booking">BOOK YOUR FERRY NOW</a>
+                |
+                <a href="#timetable">VIEW SCHEDULE</a>
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1200"
+                alt="Beautiful ocean waves"
+                width="90%"
+                height="350">
+        </center>
+
+    </section>
+
+    <hr>
+
+    <section id="features">
+
+        <center>
+            <h1>WHY CHOOSE SEAWAY?</h1>
+        </center>
+
+        <table border="1" width="100%" >
+            <tr>
+                <td align="center">
+                    <h2>🚢</h2>
+                    <h3>Easy Ferry Booking</h3>
+                    <p>Plan your journey and reserve your ferry tickets.</p>
+                </td>
+
+                <td align="center">
+                    <h2>🕒</h2>
+                    <h3>Live-style Timetable</h3>
+                    <p>Explore scheduled departure and arrival timings.</p>
+                </td>
+
+                <td align="center">
+                    <h2>🚗</h2>
+                    <h3>Vehicle Transportation</h3>
+                    <p>Understand passenger and vehicle ferry services.</p>
+                </td>
+
+                <td align="center">
+                    <h2>🎫</h2>
+                    <h3>Digital Tickets</h3>
+                    <p>Access your booking details electronically.</p>
+                </td>
+            </tr>
+        </table>
+
+    </section>
+
+    <hr>
+
+    <section id="booking">
+
+        <center>
+            <h1>🎫 BOOK YOUR FERRY TICKET</h1>
+            <p>Complete your journey details below.</p>
+        </center>
+
+        <form action="#" method="get">
+
+            <fieldset>
+
+                <legend><h2>1. Journey Information</h2></legend>
+
+                <label for="departure">Departure Jetty:</label>
+                <br>
+
+                <select id="departure" name="departure" required>
+                    <option value="">Select Departure Jetty</option>
+                    <option>Port Blair Jetty</option>
+                    <option>Havelock Jetty</option>
+                    <option>Neil Island Jetty</option>
+                    <option>Chennai Harbour</option>
+                    <option>Kochi Harbour</option>
+                    <option>Mandwa Jetty</option>
+                    <option>Gateway of India</option>
+                </select>
+
+                <br><br>
+
+                <label for="arrival">Destination Jetty:</label>
+                <br>
+
+                <select id="arrival" name="arrival" required>
+                    <option value="">Select Destination Jetty</option>
+                    <option>Port Blair Jetty</option>
+                    <option>Havelock Jetty</option>
+                    <option>Neil Island Jetty</option>
+                    <option>Chennai Harbour</option>
+                    <option>Kochi Harbour</option>
+                    <option>Mandwa Jetty</option>
+                    <option>Gateway of India</option>
+                </select>
+
+                <br><br>
+
+                <label for="date">Journey Date:</label>
+                <br>
+
+                <input type="date" id="date" name="date" required>
+
+                <br><br>
+
+                <label for="trip">Journey Type:</label>
+                <br>
+
+                <select id="trip" name="trip">
+                    <option>One Way</option>
+                    <option>Round Trip</option>
+                </select>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend><h2>2. Select Ferry Type</h2></legend>
+
+                <input type="radio" id="passenger" name="ferry"
+                    value="passenger" required>
+
+                <label for="passenger">
+                    🚢 Passenger Ferry
+                </label>
+
+                <p>
+                    Designed for individuals, families and tourists.
+                    Passengers travel without taking their personal vehicles.
+                </p>
+
+                <input type="radio" id="vehicle" name="ferry"
+                    value="vehicle">
+
+                <label for="vehicle">
+                    🚗 Vehicle Ferry
+                </label>
+
+                <p>
+                    Designed for transporting passengers along with
+                    eligible vehicles such as cars and motorcycles.
+                </p>
+
+                <br>
+
+                <label for="vehicleType">Vehicle Category:</label>
+                <br>
+
+                <select id="vehicleType" name="vehicleType">
+                    <option value="none">No Vehicle</option>
+                    <option>Motorcycle</option>
+                    <option>Car</option>
+                    <option>SUV</option>
+                    <option>Commercial Vehicle</option>
+                </select>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend><h2>3. Passenger Details</h2></legend>
+
+                <label for="name">Full Name:</label>
+                <br>
+
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <br>
+
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label for="phone">Mobile Number:</label>
+                <br>
+
+                <input type="tel" id="phone" name="phone"
+                    placeholder="Enter mobile number" required>
+
+                <br><br>
+
+                <label for="adults">Number of Adults:</label>
+                <br>
+
+                <input type="number" id="adults" name="adults"
+                    min="1" max="20" value="1" required>
+
+                <br><br>
+
+                <label for="children">Number of Children:</label>
+                <br>
+
+                <input type="number" id="children" name="children"
+                    min="0" max="20" value="0">
+
+                <br><br>
+
+                <label for="class">Travel Class:</label>
+                <br>
+
+                <select id="class" name="class">
+                    <option>Economy</option>
+                    <option>Premium</option>
+                    <option>Business</option>
+                    <option>Luxury</option>
+                </select>
+
+            </fieldset>
+
+
+            <fieldset>
+
+                <legend><h2>4. Additional Requirements</h2></legend>
+
+                <input type="checkbox" id="luggage" name="luggage">
+                <label for="luggage">Extra Luggage</label>
+
+                <br>
+
+                <input type="checkbox" id="wheelchair" name="wheelchair">
+                <label for="wheelchair">Wheelchair Assistance</label>
+
+                <br>cl
+
+                <input type="checkbox" id="window" name="window">
+                <label for="window">Window Seat Preference</label>
+
+                <br><br>
+
+                <label for="message">Special Instructions:</label>
+                <br>
+
+                <textarea id="message" name="message"
+                    rows="5" cols="40"
+                    placeholder="Enter your requirements here"></textarea>
+
+            </fieldset>
+
+
+            <center>
+                <br>
+
+                <input type="checkbox" required>
+                I agree to the booking terms and conditions.
+
+                <br><br>
+
+                <button type="submit">
+                    CONFIRM BOOKING
+                </button>
+
+                <button type="reset">
+                    RESET FORM
+                </button>
+
+            </center>
+
+        </form>
+
+    </section>
+
+    <hr>
+
+
+    <section id="timetable">
+
+        <center>
+            <h1>🕒 FERRY DEPARTURE TIMETABLE</h1>
+            <p>Sample schedules for demonstration purposes.</p>
+        </center>
+
+        <table border="1" width="100%" cellpadding="12">
+
+            <tr>
+                <th>Ferry ID</th>
+                <th>Departure</th>
+                <th>Destination</th>
+                <th>Departure Time</th>
+                <th>Arrival Time</th>
+                <th>Ferry Type</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>SW101</td>
+                <td>Port Blair</td>
+                <td>Havelock</td>
+                <td>08:00 AM</td>
+                <td>09:30 AM</td>
+                <td>Passenger</td>
+                <td>Scheduled</td>
+            </tr>
+
+            <tr>
+                <td>SW102</td>
+                <td>Havelock</td>
+                <td>Neil Island</td>
+                <td>10:00 AM</td>
+                <td>11:00 AM</td>
+                <td>Passenger</td>
+                <td>Scheduled</td>
+            </tr>
+
+            <tr>
+                <td>SW103</td>
+                <td>Gateway of India</td>
+                <td>Mandwa</td>
+                <td>09:00 AM</td>
+                <td>10:00 AM</td>
+                <td>Vehicle</td>
+                <td>Scheduled</td>
+            </tr>
+
+            <tr>
+                <td>SW104</td>
+                <td>Kochi</td>
+                <td>Vypin</td>
+                <td>11:00 AM</td>
+                <td>11:30 AM</td>
+                <td>Passenger</td>
+                <td>Scheduled</td>
+            </tr>
+
+            <tr>
+                <td>SW105</td>
+                <td>Chennai</td>
+                <td>Nearby Coastal Island</td>
+                <td>01:00 PM</td>
+                <td>02:30 PM</td>
+                <td>Vehicle</td>
+                <td>Scheduled</td>
+            </tr>
+
+        </table>
+
+        <center>
+            <p>
+                <strong>Note:</strong>
+                These are illustrative routes and timings,
+                not verified operating services.
+            </p>
+        </center>
+
+    </section>
+
+    <hr>
+
+    <section id="destinations">
+
+        <center>
+            <h1>🏝️ EXPLORE POPULAR DESTINATIONS</h1>
+            <p>Discover beautiful coastal destinations.</p>
+        </center>
+
+        <table width="100%" cellpadding="15">
+
+            <tr>
+
+                <td align="center">
+                    <img
+                        src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=500"
+                        width="250"
+                        height="170"
+                        alt="Tropical beach">
+
+                    <h3>Havelock Island</h3>
+
+                    <p>Explore beautiful beaches and crystal-clear waters.</p>
+
+                    <a href="#booking">Book Journey</a>
+                </td>
+
+                <td align="center">
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500"
+                        width="250"
+                        height="170"
+                        alt="Beautiful island beach">
+
+                    <h3>Neil Island</h3>
+
+                    <p>Experience peaceful island scenery and marine beauty.</p>
+
+                    <a href="#booking">Book Journey</a>
+                </td>
+
+                <td align="center">
+                    <img
+                        src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=500"
+                        width="250"
+                        height="170"
+                        alt="Ocean destination">
+
+                    <h3>Coastal Paradise</h3>
+
+                    <p>Enjoy relaxing coastal journeys and ocean views.</p>
+
+                    <a href="#booking">Book Journey</a>
+                </td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <section id="fares">
+
+        <center>
+            <h1>💰 FERRY FARE GUIDE</h1>
+            <p>Illustrative fares for the project demonstration.</p>
+        </center>
+
+        <table border="1" width="100%" cellpadding="12">
+
+            <tr>
+                <th>Ferry Category</th>
+                <th>Travel Class</th>
+                <th>Sample Fare</th>
+            </tr>
+
+            <tr>
+                <td>Passenger Ferry</td>
+                <td>Economy</td>
+                <td>₹150</td>
+            </tr>
+
+            <tr>
+                <td>Passenger Ferry</td>
+                <td>Premium</td>
+                <td>₹300</td>
+            </tr>
+
+            <tr>
+                <td>Passenger Ferry</td>
+                <td>Business</td>
+                <td>₹500</td>
+            </tr>
+
+            <tr>
+                <td>Vehicle Ferry</td>
+                <td>Motorcycle</td>
+                <td>₹250</td>
+            </tr>
+
+            <tr>
+                <td>Vehicle Ferry</td>
+                <td>Car</td>
+                <td>₹800</td>
+            </tr>
+
+            <tr>
+                <td>Vehicle Ferry</td>
+                <td>SUV</td>
+                <td>₹1200</td>
+            </tr>
+
+        </table>
+
+        <p>
+            <strong>Important:</strong>
+            Actual fares depend on the ferry operator, route,
+            passenger category and vehicle dimensions.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="rules">
+
+        <center>
+            <h1>🚢 KNOW YOUR FERRY</h1>
+        </center>
+
+        <table border="1" width="100%" cellpadding="15">
+
+            <tr>
+                <th>Passenger Ferry</th>
+                <th>Vehicle Ferry</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <ul>
+                        <li>Designed mainly for passengers.</li>
+                        <li>Comfortable seating arrangements.</li>
+                        <li>Suitable for tourists and commuters.</li>
+                        <li>Usually faster on passenger-only routes.</li>
+                        <li>Personal vehicles are not carried unless permitted.</li>
+                    </ul>
+                </td>
+
+                <td>
+                    <ul>
+                        <li>Designed to carry vehicles.</li>
+                        <li>Cars and motorcycles may be permitted.</li>
+                        <li>Vehicle dimensions and weight restrictions apply.</li>
+                        <li>Passengers must follow boarding instructions.</li>
+                        <li>Advance vehicle booking may be required.</li>
+                    </ul>
+                </td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+
+    <section id="steps">
+
+        <center>
+            <h1>HOW TO BOOK YOUR TICKET?</h1>
+        </center>
+
+        <ol>
+            <li>Select your departure and destination jetty.</li>
+            <li>Choose your travel date.</li>
+            <li>Select passenger or vehicle ferry.</li>
+            <li>Enter the passenger details.</li>
+            <li>Choose your preferred travel class.</li>
+            <li>Review the journey information.</li>
+            <li>Submit your booking request.</li>
+        </ol>
+
+    </section>
+
+    <hr>
+
+    <section id="safety">
+
+        <center>
+            <h1>🛟 SAFETY FIRST</h1>
+        </center>
+
+        <ul>
+            <li>Always arrive at the jetty before departure.</li>
+            <li>Carry a valid booking confirmation and identification.</li>
+            <li>Follow the crew's safety instructions.</li>
+            <li>Wear life jackets when instructed.</li>
+            <li>Do not cross restricted boarding areas.</li>
+            <li>Follow vehicle loading instructions.</li>
+            <li>Check weather and service announcements.</li>
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <section id="faq">
+
+        <center>
+            <h1>FREQUENTLY ASKED QUESTIONS</h1>
+        </center>
+
+        <details>
+            <summary>Can I book a ferry ticket online?</summary>
+            <p>
+                This frontend project demonstrates an online booking form.
+                Actual ticket issuance requires a booking service.
+            </p>
+        </details>
+
+        <details>
+            <summary>What is the difference between passenger and vehicle ferries?</summary>
+            <p>
+                Passenger ferries primarily transport people,
+                whereas vehicle ferries can transport eligible vehicles.
+            </p>
+        </details>
+
+        <details>
+            <summary>Can I carry my car on every ferry?</summary>
+            <p>
+                No. Only approved vehicle ferries accept cars.
+                Always check vehicle capacity and restrictions.
+            </p>
+        </details>
+
+        <details>
+            <summary>How early should I arrive?</summary>
+            <p>
+                Follow the ferry operator's reporting instructions.
+                Arriving early helps complete boarding formalities.
+            </p>
+        </details>
+
+        <details>
+            <summary>What happens if a ferry is delayed?</summary>
+            <p>
+                Check the operator's official announcements for updated
+                departure information.
+            </p>
+        </details>
+
+    </section>
+
+    <hr>
+
+    <section id="contact">
+
+        <center>
+            <h1>📞 CONTACT SEAWAY</h1>
+
+            <p>Need assistance with your journey?</p>
+
+            <p>Email: support@seaway.example</p>
+
+            <p>Customer Support: +91-9292959-25252</p>
+
+            <p>Available for booking assistance and general enquiries.</p>
+        </center>
+
+    </section>
+
+
+    
+    <footer>
+
+        <hr>
+
+        <center>
+
+            <h2>🌊 SEAWAY</h2>
+
+            <p>
+                Making Coastal Travel Easier, Smarter and More Convenient.
+            </p>
+
+            <p>
+                <a href="#home">Home</a> |
+                <a href="#booking">Book Tickets</a> |
+                <a href="#timetable">Timetable</a> |
+                <a href="#contact">Contact Us</a>
+            </p>
+
+            <p>
+                © 2026 SeaWay Ferry Portal.
+                Academic Frontend Project.
+            </p>
+
+            <p>Designed for Coastal Communities and Island Explorers.</p>
+
+        </center>
+
+    </footer>
+
+</body>
+</html>
